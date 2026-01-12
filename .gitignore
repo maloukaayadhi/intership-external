@@ -1,0 +1,19 @@
+# Environnement
+env/
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Données
+*.json
+*.txt
+
+# FAISS / vecteurs
+*.faiss
+embeddings/
+
+# Cache
+__pycache__/
+*.pyc
